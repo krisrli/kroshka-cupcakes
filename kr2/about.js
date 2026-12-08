@@ -11,8 +11,6 @@ async function loadAbout() {
     const email = document.getElementById("author-email");
     email.textContent = data.author.email;
     email.href = "mailto:" + data.author.email;
-    document.getElementById("work-one").href = data.author.workOne;
-    document.getElementById("work-two").href = data.author.workTwo;
     document.getElementById("program-name").textContent = data.program.name;
     document.getElementById("program-description").textContent =
       data.program.description;
