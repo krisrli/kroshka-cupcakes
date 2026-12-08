@@ -1,0 +1,70 @@
+[
+  {
+    "id": "berry",
+    "name": "Малиновое облако",
+    "desc": "Ванильный бисквит, малиновая начинка и нежный крем-чиз.",
+    "price": 240,
+    "tag": "Ягодные",
+    "color": "#ed86a0",
+    "bg": "#f8dbe4",
+    "berry": true,
+    "category": "classics",
+    "image": "images/berry.svg"
+  },
+  {
+    "id": "choco",
+    "name": "Шоколадная любовь",
+    "desc": "Шоколадный бисквит, ганаш и шапочка какао-крема.",
+    "price": 260,
+    "tag": "Шоколадные",
+    "color": "#754337",
+    "bg": "#edddd3",
+    "category": "classics",
+    "image": "images/choco.svg"
+  },
+  {
+    "id": "vanilla",
+    "name": "Ванильная нежность",
+    "desc": "Классический ванильный бисквит и сливочный крем.",
+    "price": 220,
+    "tag": "Классика",
+    "color": "#fff0cb",
+    "bg": "#f2e9cf",
+    "category": "classics",
+    "image": "images/vanilla.svg"
+  },
+  {
+    "id": "pistachio",
+    "name": "Фисташковый поцелуй",
+    "desc": "Фисташковый бисквит, крем-чиз и ореховая крошка.",
+    "price": 290,
+    "tag": "Ореховые",
+    "color": "#a1b787",
+    "bg": "#e1e8d6",
+    "category": "special",
+    "image": "images/pistachio.svg"
+  },
+  {
+    "id": "cherry",
+    "name": "Вишнёвый бархат",
+    "desc": "Красный бархат, вишнёвое конфи и сливочный крем.",
+    "price": 270,
+    "tag": "Ягодные",
+    "color": "#f8c9cb",
+    "bg": "#eed5dc",
+    "berry": true,
+    "category": "special",
+    "image": "images/cherry.svg"
+  },
+  {
+    "id": "caramel",
+    "name": "Солёная карамель",
+    "desc": "Ванильный бисквит, домашняя карамель и крем-чиз.",
+    "price": 250,
+    "tag": "Классика",
+    "color": "#d7a16a",
+    "bg": "#f3dfc5",
+    "category": "special",
+    "image": "images/caramel.svg"
+  }
+]

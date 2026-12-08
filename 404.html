@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Страница не найдена — Крошка</title>
+    <script>
+      const page = window.location.pathname.match(
+        /^\/kroshka-cupcakes\/(algorithm|catalog|contacts|delivery|order|passport-dom|passport-latin|photo|study|index)\.html$/,
+      );
+      if (page) {
+        window.location.replace(
+          "/kroshka-cupcakes/kr1/" +
+            page[1] +
+            ".html" +
+            window.location.search +
+            window.location.hash,
+        );
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Страница не найдена</h1>
+    <p><a href="/kroshka-cupcakes/kr1/">Открыть КР1</a></p>
+    <p><a href="/kroshka-cupcakes/kr2/">Открыть КР2</a></p>
+  </body>
+</html>

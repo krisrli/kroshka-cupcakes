@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Контакты и автор — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+        ><a href="contacts.html" aria-current="page">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">ДАВАЙТЕ ЗНАКОМИТЬСЯ</span>
+        <h1>На связи — <em>Кристина.</em></h1>
+        <p>Автор сайта магазина капкейков «Крошка».</p>
+      </section>
+      <nav class="anchors" aria-label="На этой странице">
+        <a href="#author">Автор</a><a href="#contact-form">Написать</a>
+      </nav>
+      <section class="section contact-grid">
+        <aside class="author-card" id="author">
+          <img
+            src="images/logo.svg"
+            alt="Логотип Крошка"
+            width="80"
+            height="80"
+          />
+          <h2>Румянцева<br /><em>Кристина</em></h2>
+          <p>Группа 25НДИЗ-1</p>
+          <p>
+            <a href="mailto:kristinrumyantseva@gmail.com"
+              >kristinrumyantseva@gmail.com</a
+            >
+          </p>
+          <p>
+            Выберите любимые вкусы, соберите коробочку и добавьте тёплое
+            пожелание к подарку.
+          </p>
+          <a class="text-link" href="study.html">Посмотреть задания</a>
+        </aside>
+        <form
+          id="contact-form"
+          action="https://httpbin.org/get"
+          method="get"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="form-card"
+        >
+          <h2>Контактная форма</h2>
+          <p>
+            После отправки сервис httpbin покажет введённые данные в новой
+            вкладке. Используйте тестовые контакты.
+          </p>
+          <div class="form-grid">
+            <label
+              >Фамилия<input
+                name="surname"
+                value="Румянцева"
+                required
+                autocomplete="family-name" /></label
+            ><label
+              >Имя<input
+                name="first_name"
+                value="Кристина"
+                required
+                autocomplete="given-name" /></label
+            ><label
+              >Группа<input name="group" value="25НДИЗ-1" required /></label
+            ><label
+              >Телефон<input
+                name="phone"
+                type="tel"
+                placeholder="+7 (000) 000-00-00"
+                required /></label
+            ><label
+              >Электронная почта<input
+                name="email"
+                type="email"
+                placeholder="student@example.com"
+                required /></label
+            ><label
+              >Дата сообщения<input
+                name="message_date"
+                type="date"
+                data-today
+                required
+            /></label>
+          </div>
+          <label
+            >Сообщение<textarea
+              name="message"
+              rows="4"
+              placeholder="Ваши пожелания к проекту"
+            ></textarea></label
+          ><button class="button" type="submit">Отправить данные</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a><a href="study.html">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

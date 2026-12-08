@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Магазин капкейков Крошка. Каталог вкусов и подарочные наборы."
+    />
+    <title>Каталог капкейков — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"
+          ><img
+            src="images/logo.svg"
+            width="43"
+            height="43"
+            alt="Капкейк — логотип магазина"
+          /><span>крошка<small>мастерская капкейков</small></span></a
+        >
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="index.html">Главная</a
+          ><a href="catalog.html" aria-current="page">Каталог</a
+          ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+          ><a href="about.html">Об авторе</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="container main-content">
+      <div class="page-heading">
+        <p class="eyebrow">НАЙДИТЕ СВОЙ ВКУС</p>
+        <h1>Сладкая коллекция</h1>
+        <p>Шесть капкейков: три знакомых вкуса и три особенных сочетания.</p>
+      </div>
+      <nav class="section-links" aria-label="На этой странице">
+        <a href="#classics">Любимая классика</a
+        ><a href="#special">Особенные вкусы</a>
+      </nav>
+      <p id="catalog-status" role="status">Загружаем коллекцию…</p>
+      <section id="classics" class="content-section">
+        <h2>Любимая классика</h2>
+        <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4"
+          id="classic-products"
+        ></div>
+      </section>
+      <section id="special" class="content-section">
+        <h2>Особенные вкусы</h2>
+        <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4"
+          id="special-products"
+        ></div>
+      </section>
+      <noscript
+        ><p>
+          Для загрузки каталога включите JavaScript.
+          <a href="data/products.json">Открыть список вкусов</a>.
+        </p></noscript
+      >
+      <p class="back-to-top"><a href="#top">К началу страницы</a></p>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Крошка · Румянцева Кристина · 25НДИЗ-1</span>
+        <nav aria-label="Дополнительная навигация">
+          <a href="../kr1/">КР1</a><a href="index.html">КР2</a
+          ><a
+            href="https://ru.wikipedia.org/wiki/Капкейк"
+            target="_blank"
+            rel="noopener noreferrer"
+            >История капкейка</a
+          >
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Каталог капкейков — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a
+        ><a href="catalog.html" aria-current="page">Каталог</a
+        ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+        ><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">ВЫБИРАЙТЕ СЕРДЦЕМ</span>
+        <h1>Ваша сладкая <em>коллекция.</em></h1>
+        <p>
+          Шесть вкусов, которые хочется попробовать. Добавляйте любимые в
+          коробочку.
+        </p>
+      </section>
+      <section class="section catalog-section" id="collection">
+        <nav class="anchors" aria-label="На этой странице">
+          <a href="#collection">Коллекция</a
+          ><a href="#ingredients">О составе</a>
+        </nav>
+        <div class="catalog-tools">
+          <div class="filters" aria-label="Фильтр вкусов">
+            <button data-filter="Все вкусы" aria-pressed="true">
+              Все вкусы</button
+            ><button data-filter="Ягодные" aria-pressed="false">Ягодные</button
+            ><button data-filter="Шоколадные" aria-pressed="false">
+              Шоколадные</button
+            ><button data-filter="Классика" aria-pressed="false">
+              Классика</button
+            ><button data-filter="Ореховые" aria-pressed="false">
+              Ореховые
+            </button>
+          </div>
+          <label class="sort"
+            >Сортировка<select id="sort">
+              <option value="default">Как в коллекции</option>
+              <option value="asc">Сначала дешевле</option>
+              <option value="desc">Сначала дороже</option>
+            </select></label
+          >
+        </div>
+        <p class="muted" id="product-count" aria-live="polite">
+          В коллекции: 6 вкусов
+        </p>
+        <div class="products" id="catalog-grid">
+          <article class="product" data-category="Ягодные" data-price="240">
+            <a
+              href="photo.html?flavor=berry"
+              class="product-image"
+              aria-label="Подробнее: Малиновое облако"
+              ><img
+                src="images/berry.svg"
+                alt="Иллюстрация капкейка «Малиновое облако»"
+                width="600"
+                height="500"
+                loading="lazy"
+              /><span class="pill">Любимчик</span></a
+            >
+            <div class="product-title">
+              <h3>Малиновое облако</h3>
+              <span>240 ₽</span>
+            </div>
+            <p>Ванильный бисквит, малиновая начинка и нежный крем-чиз.</p>
+            <button class="add-button" data-add="berry">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Шоколадные" data-price="260">
+            <a
+              href="photo.html?flavor=choco"
+              class="product-image"
+              aria-label="Подробнее: Шоколадная любовь"
+              ><img
+                src="images/choco.svg"
+                alt="Иллюстрация капкейка «Шоколадная любовь»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Шоколадная любовь</h3>
+              <span>260 ₽</span>
+            </div>
+            <p>Шоколадный бисквит, ганаш и шапочка какао-крема.</p>
+            <button class="add-button" data-add="choco">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Классика" data-price="220">
+            <a
+              href="photo.html?flavor=vanilla"
+              class="product-image"
+              aria-label="Подробнее: Ванильная нежность"
+              ><img
+                src="images/vanilla.svg"
+                alt="Иллюстрация капкейка «Ванильная нежность»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Ванильная нежность</h3>
+              <span>220 ₽</span>
+            </div>
+            <p>Классический ванильный бисквит и сливочный крем.</p>
+            <button class="add-button" data-add="vanilla">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Ореховые" data-price="290">
+            <a
+              href="photo.html?flavor=pistachio"
+              class="product-image"
+              aria-label="Подробнее: Фисташковый поцелуй"
+              ><img
+                src="images/pistachio.svg"
+                alt="Иллюстрация капкейка «Фисташковый поцелуй»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Фисташковый поцелуй</h3>
+              <span>290 ₽</span>
+            </div>
+            <p>Фисташковый бисквит, крем-чиз и ореховая крошка.</p>
+            <button class="add-button" data-add="pistachio">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Ягодные" data-price="270">
+            <a
+              href="photo.html?flavor=cherry"
+              class="product-image"
+              aria-label="Подробнее: Вишнёвый бархат"
+              ><img
+                src="images/cherry.svg"
+                alt="Иллюстрация капкейка «Вишнёвый бархат»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Вишнёвый бархат</h3>
+              <span>270 ₽</span>
+            </div>
+            <p>Красный бархат, вишнёвое конфи и сливочный крем.</p>
+            <button class="add-button" data-add="cherry">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Классика" data-price="250">
+            <a
+              href="photo.html?flavor=caramel"
+              class="product-image"
+              aria-label="Подробнее: Солёная карамель"
+              ><img
+                src="images/caramel.svg"
+                alt="Иллюстрация капкейка «Солёная карамель»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Солёная карамель</h3>
+              <span>250 ₽</span>
+            </div>
+            <p>Ванильный бисквит, домашняя карамель и крем-чиз.</p>
+            <button class="add-button" data-add="caramel">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+        </div>
+        <aside class="allergen" id="ingredients">
+          <h2>Забота — в деталях</h2>
+          <p>
+            В рецептах могут содержаться молоко, яйца, пшеница и орехи. При
+            выборе десертов учитывайте индивидуальные ограничения и уточняйте
+            состав.
+          </p>
+          <a href="delivery.html#table">Сравнить наборы</a>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a><a href="study.html">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

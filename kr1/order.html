@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Собрать заказ — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html">Наборы</a
+        ><a href="order.html" aria-current="page">Заказ</a
+        ><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">СОБЕРИТЕ СЛАДКИЙ ПОВОД</span>
+        <h1>Ваша <em>коробочка.</em></h1>
+        <p>
+          Соберите набор и проверьте его стоимость. Оплата и доставка через сайт
+          недоступны.
+        </p>
+      </section>
+      <nav class="anchors" aria-label="На этой странице">
+        <a href="#order-form">Форма заказа</a
+        ><a href="#summary">Состав набора</a>
+      </nav>
+      <section class="section order-grid">
+        <form
+          id="order-form"
+          class="form-card"
+          action="https://httpbin.org/get"
+          method="get"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <h2>Детали заказа</h2>
+          <input type="hidden" name="project" value="kroshka-cupcakes" /><input
+            type="hidden"
+            name="cart"
+            id="cart-field"
+          /><input type="hidden" name="total_price" id="total-field" />
+          <div class="form-grid">
+            <label
+              >Ваше имя<input
+                type="text"
+                name="customer"
+                value="Кристина"
+                required /></label
+            ><label
+              >Электронная почта<input
+                type="email"
+                name="email"
+                placeholder="student@example.com"
+                required /></label
+            ><label
+              >Вкус по умолчанию<select name="flavor" id="order-flavor">
+                <option value="berry">Малиновое облако · 240 ₽</option>
+                <option value="choco">Шоколадная любовь · 260 ₽</option>
+                <option value="vanilla">Ванильная нежность · 220 ₽</option>
+                <option value="pistachio">Фисташковый поцелуй · 290 ₽</option>
+                <option value="cherry">Вишнёвый бархат · 270 ₽</option>
+                <option value="caramel">Солёная карамель · 250 ₽</option>
+              </select></label
+            ><label
+              >Количество капкейков<input
+                type="number"
+                name="quantity"
+                id="order-quantity"
+                value="6"
+                min="1"
+                max="100"
+                required /></label
+            ><label
+              >Дата праздника<input
+                type="date"
+                name="celebration_date"
+                data-today
+                required /></label
+            ><label
+              >Код заказа<input
+                type="password"
+                name="demo_code"
+                value="demo123"
+                minlength="4"
+                required
+              /><small>Не используйте пароль от личных аккаунтов.</small></label
+            >
+          </div>
+          <fieldset>
+            <legend>Как получить</legend>
+            <label class="choice"
+              ><input type="radio" name="delivery" value="pickup" checked />
+              Самовывоз · 0 ₽</label
+            ><label class="choice"
+              ><input type="radio" name="delivery" value="courier" /> Курьер ·
+              350 ₽</label
+            >
+          </fieldset>
+          <label class="choice"
+            ><input
+              type="checkbox"
+              name="gift_wrap"
+              id="gift-wrap"
+              value="yes"
+            />
+            Подарочная лента · 150 ₽</label
+          ><label
+            >Текст открытки<textarea
+              name="card_message"
+              rows="3"
+              placeholder="Пара тёплых слов"
+            ></textarea></label
+          ><label class="choice"
+            ><input
+              type="checkbox"
+              name="demo_confirmed"
+              value="yes"
+              required
+            />
+            Я проверил(а) состав коробочки и дату</label
+          >
+          <p class="muted">
+            Кнопка отправит данные в httpbin и откроет ответ в новой вкладке.
+            Используйте тестовые данные.
+          </p>
+          <button class="button" type="submit">Отправить данные заказа</button>
+        </form>
+        <aside class="order-summary" id="summary">
+          <span class="eyebrow">ВАШ СЛАДКИЙ НАБОР</span>
+          <h2>Внутри <em>коробочки</em></h2>
+          <div id="order-lines"></div>
+          <p id="order-total" class="total" aria-live="polite"></p>
+          <a class="text-link" href="catalog.html">Добавить другие вкусы</a>
+          <hr />
+          <p>
+            Если корзина пуста, сумма рассчитывается по выбранному вкусу и
+            количеству. Если в корзине уже есть товары, используем её состав.
+          </p>
+          <button type="button" class="text-button" id="use-form-set">
+            Собрать набор из полей формы
+          </button>
+        </aside>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a><a href="study.html">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

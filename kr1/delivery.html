@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Доставка и забота — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html" aria-current="page">Наборы</a
+        ><a href="order.html">Заказ</a><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">ПУТЬ К ВАШЕМУ СЛАДКОМУ МОМЕНТУ</span>
+        <h1>Всё сложится <em>нежно.</em></h1>
+        <p>
+          Как выбрать набор, подготовить подарок и сохранить капкейки красивыми.
+        </p>
+        <div class="anchors">
+          <a href="#how">Как заказать</a><a href="#table">Наборы</a
+          ><a href="#care">Хранение</a>
+        </div>
+      </section>
+      <section class="section split" id="how">
+        <div>
+          <h2>От выбора<br /><em>до коробочки.</em></h2>
+          <p>Три шага к вашей сладкой коробочке.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Найдите любимые вкусы</h3>
+            <p>Добавьте капкейки в корзину и укажите количество.</p>
+          </li>
+          <li>
+            <h3>Продумайте детали</h3>
+            <ul>
+              <li>
+                Выберите упаковку:
+                <ul>
+                  <li>обычная коробочка;</li>
+                  <li>подарочная с лентой.</li>
+                </ul>
+              </li>
+              <li>Добавьте пожелание для открытки.</li>
+            </ul>
+          </li>
+          <li>
+            <h3>Проверьте заказ</h3>
+            <p>
+              Посмотрите состав коробочки, итоговую сумму и заполните форму.
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section class="section" id="table">
+        <h2>Сколько счастья <em>в коробке?</em></h2>
+        <p>Пример расчёта набора из ванильных капкейков по 220 ₽.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Варианты наборов
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Набор</th>
+                <th scope="col">Капкейки</th>
+                <th scope="col">Стоимость</th>
+                <th scope="col">Выбрать</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="logo-cell">Для себя</th>
+                <td>2 шт.</td>
+                <td>440 ₽</td>
+                <td><a href="order.html?set=2">Собрать</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Для двоих</th>
+                <td>4 шт.</td>
+                <td>880 ₽</td>
+                <td><a href="order.html?set=4">Собрать</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Для компании</th>
+                <td>
+                  6 шт.
+                  <a href="photo.html" target="_blank" rel="noopener"
+                    ><img
+                      class="thumbnail"
+                      src="images/berry.svg"
+                      alt="Открыть большое изображение капкейка"
+                      width="100"
+                      height="83"
+                  /></a>
+                </td>
+                <td>1 320 ₽</td>
+                <td><a href="order.html?set=6">Собрать</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section care" id="care">
+        <div>
+          <span class="eyebrow">БЕРЕЖНО К КАЖДОЙ КРОШКЕ</span>
+          <h2>Нежности нужна<br /><em>ваша забота.</em></h2>
+        </div>
+        <ul>
+          <li>Перевозите коробку горизонтально, держите за дно.</li>
+          <li>Храните десерты в холодильнике в закрытой упаковке.</li>
+          <li>Перед подачей дайте крему немного согреться.</li>
+          <li>Точные сроки и условия хранения уточняйте у изготовителя.</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a><a href="study.html">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

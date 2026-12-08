@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Маленький повод для счастья — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html" aria-current="page">Главная</a
+        ><a href="catalog.html">Каталог</a><a href="delivery.html">Наборы</a
+        ><a href="order.html">Заказ</a><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <nav class="anchors page-anchors" aria-label="На этой странице">
+        <a href="#favorites">Капкейки</a><a href="#about">О мастерской</a>
+      </nav>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">КАПКЕЙКИ ДЛЯ ВАШИХ МАЛЕНЬКИХ ПРАЗДНИКОВ</span>
+          <h1>Счастье<br />в одной<br /><em>крошке.</em></h1>
+          <p>
+            Нежный бисквит, воздушный крем<br />и чуть-чуть волшебства.
+            Выберите<br />свой сладкий повод улыбнуться.
+          </p>
+          <a class="button" href="catalog.html">Выбрать капкейки</a>
+          <div class="hero-note">
+            <span>♡</span> Для себя, для близких, просто так
+          </div>
+        </div>
+        <div class="hero-art">
+          <img
+            src="images/hero.png"
+            alt="Три капкейка с ягодным, ванильным и шоколадным кремом на подставке"
+            width="1024"
+            height="1280"
+            fetchpriority="high"
+          />
+          <div class="seal">испечено<br /><em>с любовью</em><span>♡</span></div>
+          <div class="photo-caption">Малиновое облако · ванильная нежность</div>
+        </div>
+      </section>
+      <div class="ribbon">
+        <span>НЕЖНЫЙ КРЕМ</span> ✳ <span>ЛЮБИМЫЕ ВКУСЫ</span> ✳
+        <span>КРАСИВЫЕ КОРОБОЧКИ</span> ✳ <span>СЛАДКИЕ МОМЕНТЫ</span>
+      </div>
+      <section class="section" id="favorites">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">НАЧНИТЕ С ЛЮБИМОГО</span>
+            <h2>Какая сегодня <em>вы?</em></h2>
+          </div>
+          <a class="text-link" href="catalog.html">Все капкейки</a>
+        </div>
+        <div class="products">
+          <article class="product" data-category="Ягодные" data-price="240">
+            <a
+              href="photo.html?flavor=berry"
+              class="product-image"
+              aria-label="Подробнее: Малиновое облако"
+              ><img
+                src="images/berry.svg"
+                alt="Иллюстрация капкейка «Малиновое облако»"
+                width="600"
+                height="500"
+                loading="lazy"
+              /><span class="pill">Любимчик</span></a
+            >
+            <div class="product-title">
+              <h3>Малиновое облако</h3>
+              <span>240 ₽</span>
+            </div>
+            <p>Ванильный бисквит, малиновая начинка и нежный крем-чиз.</p>
+            <button class="add-button" data-add="berry">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Шоколадные" data-price="260">
+            <a
+              href="photo.html?flavor=choco"
+              class="product-image"
+              aria-label="Подробнее: Шоколадная любовь"
+              ><img
+                src="images/choco.svg"
+                alt="Иллюстрация капкейка «Шоколадная любовь»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Шоколадная любовь</h3>
+              <span>260 ₽</span>
+            </div>
+            <p>Шоколадный бисквит, ганаш и шапочка какао-крема.</p>
+            <button class="add-button" data-add="choco">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+          <article class="product" data-category="Классика" data-price="220">
+            <a
+              href="photo.html?flavor=vanilla"
+              class="product-image"
+              aria-label="Подробнее: Ванильная нежность"
+              ><img
+                src="images/vanilla.svg"
+                alt="Иллюстрация капкейка «Ванильная нежность»"
+                width="600"
+                height="500"
+                loading="lazy"
+            /></a>
+            <div class="product-title">
+              <h3>Ванильная нежность</h3>
+              <span>220 ₽</span>
+            </div>
+            <p>Классический ванильный бисквит и сливочный крем.</p>
+            <button class="add-button" data-add="vanilla">
+              В коробочку <span aria-hidden="true">+</span>
+            </button>
+          </article>
+        </div>
+      </section>
+      <section class="story" id="about">
+        <span class="story-flower">✳</span>
+        <div>
+          <span class="eyebrow">НАША СЛАДКАЯ ИДЕЯ</span>
+          <h2>Для счастья не нужен<br /><em>особенный повод.</em></h2>
+          <p>
+            «Крошка» — концепция небольшой кондитерской, где привычные вкусы
+            встречаются с красивыми деталями. Коробочка капкейков — это
+            комплимент, благодарность или уютный вечер с чаем.
+          </p>
+          <ul>
+            <li>Понятные сочетания и шесть вкусов на выбор.</li>
+            <li>Наборы для одного и для большой компании.</li>
+            <li>Подарочная упаковка к любому событию.</li>
+          </ul>
+          <a class="text-link" href="delivery.html#care"
+            >Как сохранить нежность</a
+          >
+        </div>
+      </section>
+      <section class="section occasion">
+        <span class="eyebrow">СОБЕРИТЕ СВОЙ МАЛЕНЬКИЙ ПРАЗДНИК</span>
+        <h2>Одна коробочка.<br /><em>Много тёплых слов.</em></h2>
+        <a class="button" href="order.html">Собрать набор</a>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a><a href="study.html">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

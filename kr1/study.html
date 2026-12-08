@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Задания — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+        ><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">HTML · CSS · JAVASCRIPT</span>
+        <h1>За сладким фасадом — <em>код.</em></h1>
+        <p>Румянцева Кристина · 25НДИЗ-1 · 2007 год рождения</p>
+      </section>
+      <section class="section study-list">
+        <a href="passport-dom.html"
+          ><span>DOM_JS</span>
+          <h2>Считываем информацию из DOM</h2>
+          <p>
+            Учебный макет паспорта, получение фамилии, имени и года рождения.
+          </p></a
+        ><a href="passport-latin.html"
+          ><span>СОБЫТИЯ JAVASCRIPT</span>
+          <h2>Изменяем кириллицу на латиницу по клику</h2>
+          <p>Румянцева → Rumyantseva, Кристина → Kristina, 2007 → MMVII.</p></a
+        ><a href="algorithm.html"
+          ><span>ЗАДАЧА № 1014</span>
+          <h2>Решение алгоритмической задачи</h2>
+          <p>
+            Поместится ли прямоугольник в другой прямоугольник? Проверка
+            размещения с поворотом и без него.
+          </p></a
+        >
+      </section>
+      <section class="section">
+        <h2>Что есть в <em>проекте</em></h2>
+        <ul>
+          <li>Пять основных страниц магазина и дополнительные задания.</li>
+          <li>Общая навигация, активный пункт, якоря и внешние ссылки.</li>
+          <li>
+            Списки, иллюстрации, миниатюра и таблица с фоновым изображением.
+          </li>
+          <li>Формы с отправкой данных на удалённый сервис.</li>
+          <li>Корзина, фильтрация и сортировка товаров.</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a
+        ><a href="study.html" aria-current="page">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

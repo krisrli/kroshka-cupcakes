@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>Решение алгоритмической задачи — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+        ><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html" aria-current="page">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">ЗАДАНИЯ · ЗАДАЧА № 1014</span>
+        <h1>Всё поместится <em>в коробку?</em></h1>
+        <p>Решение алгоритмической задачи</p>
+      </section>
+      <section class="section split">
+        <div>
+          <h2>Условие</h2>
+          <p>
+            Даны положительные вещественные числа a, b, c, d. Выясните, может ли
+            прямоугольник со сторонами a, b уместиться внутри прямоугольника со
+            сторонами c, d так, чтобы стороны внутреннего прямоугольника были
+            параллельны или перпендикулярны сторонам внешнего.
+          </p>
+          <p>Поворот на 90° допускается. Равные размеры подходят.</p>
+          <ol>
+            <li>Проверяем размещение без поворота.</li>
+            <li>Проверяем размещение с поворотом.</li>
+            <li>Если подходит хотя бы один вариант, ответ положительный.</li>
+          </ol>
+          <code
+            >(a &lt;= c &amp;&amp; b &lt;= d) || (b &lt;= c &amp;&amp; a &lt;=
+            d)</code
+          >
+        </div>
+        <form
+          class="form-card"
+          id="algorithm-form"
+          action="https://httpbin.org/get"
+          method="get"
+          target="_blank"
+          rel="noopener"
+        >
+          <input type="hidden" name="task" value="1014" /><input
+            type="hidden"
+            name="condition"
+            value="Размещение прямоугольника a,b в прямоугольнике c,d с возможным поворотом на 90 градусов"
+          /><input type="hidden" name="result" id="algorithm-hidden" />
+          <h2>Размеры прямоугольников</h2>
+          <div class="form-grid">
+            <label
+              >Сторона a · внутри<input
+                type="number"
+                step="any"
+                name="a"
+                id="side-a"
+                value="2"
+                required /></label
+            ><label
+              >Сторона b · внутри<input
+                type="number"
+                step="any"
+                name="b"
+                id="side-b"
+                value="3"
+                required /></label
+            ><label
+              >Сторона c · снаружи<input
+                type="number"
+                step="any"
+                name="c"
+                id="side-c"
+                value="4"
+                required /></label
+            ><label
+              >Сторона d · снаружи<input
+                type="number"
+                step="any"
+                name="d"
+                id="side-d"
+                value="5"
+                required
+            /></label>
+          </div>
+          <button type="button" class="button" id="calculate">
+            Проверить размещение
+          </button>
+          <p id="algorithm-result" class="result" role="status">
+            Введите размеры и нажмите кнопку.
+          </p>
+          <button type="submit" id="send-algorithm" class="add-button" disabled>
+            Отправить условие, данные и результат
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a
+        ><a href="study.html" aria-current="page">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>

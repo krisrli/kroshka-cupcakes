@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Крошка — магазин капкейков. Любимые вкусы, нежный крем и красивые подарочные наборы."
+    />
+    <title>DOM_JS. Считываем информацию из DOM — Крошка</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">К содержимому</a>
+    <div class="announcement">Маленький десерт. Большое счастье.</div>
+    <header>
+      <a class="brand" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Капкейк — логотип магазина"
+          width="44"
+          height="44"
+        /><span
+          >крошка<span class="brand-caption">мастерская капкейков</span></span
+        ></a
+      >
+      <nav class="" aria-label="Основная навигация">
+        <a href="index.html">Главная</a><a href="catalog.html">Каталог</a
+        ><a href="delivery.html">Наборы</a><a href="order.html">Заказ</a
+        ><a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="cart-button" data-open-cart aria-label="Открыть корзину">
+        Корзина <span data-cart-count>0</span>
+      </button>
+    </header>
+    <nav class="task-nav" aria-label="Задания">
+      <a href="passport-dom.html" aria-current="page">Считывание DOM</a
+      ><a href="passport-latin.html">Кириллица и латиница</a
+      ><a href="algorithm.html">Алгоритмическая задача</a>
+    </nav>
+    <main id="main">
+      <section class="page-intro">
+        <span class="eyebrow">ЗАДАНИЯ · DOM И JAVASCRIPT</span>
+        <h1>Информация <em>из DOM.</em></h1>
+        <p>DOM_JS. Считываем информацию из DOM</p>
+      </section>
+      <section class="section passport-grid">
+        <div class="passport">
+          <div class="passport-mark">УЧЕБНЫЙ МАКЕТ · НЕ ДОКУМЕНТ</div>
+          <div class="passport-top">
+            <h2>Паспорт</h2>
+            <p>Макет второй и третьей страниц</p>
+            <p>Выдан: проект «Крошка»</p>
+            <p>Дата выдачи: 01.09.2025</p>
+            <p>Код подразделения: 000-000</p>
+          </div>
+          <div class="passport-bottom">
+            <div class="portrait" aria-label="Условное место фотографии">
+              <svg viewBox="0 0 100 120" aria-hidden="true">
+                <circle cx="50" cy="38" r="23" />
+                <path d="M10 114c0-55 80-55 80 0z" />
+              </svg>
+            </div>
+            <div>
+              <p>Фамилия <strong id="passport-surname">Румянцева</strong></p>
+              <p>Имя <strong id="passport-name">Кристина</strong></p>
+              <p>Год рождения <strong id="passport-year">2007</strong></p>
+              <p>Группа <strong>25НДИЗ-1</strong></p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2>Читаем данные со страницы</h2>
+          <p>
+            Значения берутся из элементов настоящего DOM, показанных в макете
+            слева.
+          </p>
+          <button class="button" id="read-dom">Считать из DOM</button>
+          <pre id="dom-output" aria-live="polite">Результат появится здесь</pre>
+          <h3>Команды для консоли браузера</h3>
+          <pre>
+document.getElementById('passport-surname').innerText
+document.getElementById('passport-name').innerText
+document.getElementById('passport-year').innerText</pre>
+          <p>
+            Откройте инструменты разработчика (F12), вкладку Console и выполните
+            эти команды.
+          </p>
+          <a class="text-link" href="passport-latin.html">Изменение по клику</a>
+        </div>
+      </section>
+      <section class="dom-evidence" id="dom-screenshot">
+        <h2>Результат чтения DOM</h2>
+        <figure>
+          <a href="images/dom-result.jpg" target="_blank" rel="noopener"
+            ><img
+              src="images/dom-result.jpg"
+              alt="Страница паспорта после считывания из DOM: Румянцева, Кристина, 2007"
+          /></a>
+          <figcaption>
+            Фамилия, имя и год рождения, полученные из элементов страницы.
+            Нажмите на изображение, чтобы увеличить.
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="brand" href="index.html"
+          >крошка<span class="asterisk">✳</span></a
+        >
+        <p>Сладкие поводы быть рядом.</p>
+        <a href="#top">К началу страницы</a>
+      </div>
+      <div class="footer-bottom">
+        <p>Румянцева Кристина · 25НДИЗ-1</p>
+        <a href="../kr2/">КР2</a
+        ><a href="study.html" aria-current="page">Задания</a
+        ><a
+          href="https://ru.wikipedia.org/wiki/Капкейк"
+          target="_blank"
+          rel="noopener noreferrer"
+          >История капкейка</a
+        >
+      </div>
+    </footer>
+    <dialog id="cart-dialog">
+      <div class="dialog-head">
+        <h2>Ваша коробочка</h2>
+        <button
+          data-close-cart
+          aria-label="Закрыть корзину"
+          class="icon-button"
+        >
+          ×
+        </button>
+      </div>
+      <div id="cart-items"></div>
+      <div id="cart-total"></div>
+      <a href="order.html" class="button" id="checkout-link"
+        >Перейти к заказу</a
+      >
+    </dialog>
+    <p class="toast" role="status" aria-live="polite"></p>
+  </body>
+</html>
